@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import pageMarkup from "../content-pages/appointments.html?raw";
+---
+<SiteLayout title="Book an Appointment Online \u00b7 Brightside Dental" description="Request a dental appointment online with Brightside Dental in Portwell." page="appointments">
+  <Fragment set:html={pageMarkup} />
+</SiteLayout>

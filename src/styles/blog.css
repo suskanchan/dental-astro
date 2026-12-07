@@ -1,0 +1,26 @@
+/* Additional styles for the optional Markdown blog. Original six-page styling remains in the captured stylesheet. */
+.blog-shell { width: min(100% - 2.5rem, 1120px); margin: 0 auto; padding: clamp(3.5rem, 8vw, 7rem) 0; color: #243b36; }
+.blog-kicker { color: #1b625b; font-size: .76rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 1rem; }
+.blog-shell > h1, .blog-article-head h1 { max-width: 850px; margin: 0; color: #183c36; font-family: "Fraunces", Georgia, serif; font-size: clamp(2.8rem, 6vw, 5.2rem); font-weight: 600; line-height: 1.04; letter-spacing: -.045em; }
+.blog-intro { max-width: 650px; color: #65756e; font-size: 1.15rem; line-height: 1.7; margin: 1.25rem 0 3rem; }
+.blog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+.blog-card { overflow: hidden; border: 1px solid #e2e9e4; border-radius: 1.1rem; background: #fff; }
+.blog-card img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.blog-card-body { padding: 1.5rem; }
+.blog-date { color: #75857d; font-size: .85rem; font-weight: 600; }
+.blog-card h2 { margin: .65rem 0; font-family: "Fraunces", Georgia, serif; font-size: 1.55rem; line-height: 1.2; }
+.blog-card h2 a { color: #183c36; text-decoration: none; }
+.blog-card p:not(.blog-date) { color: #65756e; line-height: 1.65; }
+.blog-read, .blog-back { display: inline-flex; gap: .5rem; color: #1b625b; font-weight: 700; text-decoration: none; margin-top: .75rem; }
+.blog-back { margin: 0 0 2rem; }
+.blog-article { max-width: 860px; }
+.blog-article-head { padding: 2rem 0 2.5rem; border-bottom: 1px solid #e2e9e4; }
+.blog-article-head .blog-intro { margin-bottom: 1rem; }
+.blog-prose { max-width: 720px; padding: 2.5rem 0; color: #43564e; font-size: 1.08rem; line-height: 1.85; }
+.blog-prose h2 { margin: 2.2rem 0 .75rem; color: #183c36; font-family: "Fraunces", Georgia, serif; font-size: 2rem; line-height: 1.2; }
+.blog-prose a { color: #1b625b; }
+.blog-cta { margin-top: 2rem; padding: 2rem; border-radius: 1rem; background: #eff5f0; }
+.blog-cta h2 { margin: 0 0 .5rem; color: #183c36; font-family: "Fraunces", Georgia, serif; font-size: 2rem; }
+.blog-cta a { display: inline-block; margin-top: .5rem; padding: .85rem 1.2rem; border-radius: 999px; background: #1b625b; color: #fff; font-weight: 700; text-decoration: none; }
+@media (max-width: 800px) { .blog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .blog-grid { grid-template-columns: 1fr; } .blog-shell { width: min(100% - 2rem, 1120px); } }

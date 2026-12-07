@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import pageMarkup from "../content-pages/services.html?raw";
+---
+<SiteLayout title="Services & Costs \u2014 Brightside Dental" description="Explore dental treatments and typical costs at Brightside Dental in Portwell." page="services">
+  <Fragment set:html={pageMarkup} />
+</SiteLayout>

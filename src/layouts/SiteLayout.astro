@@ -1,0 +1,31 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  page?: string;
+}
+const { title, description = "Gentle, modern dental care for the whole family, in the heart of Portwell since 2009.", page = "" } = Astro.props;
+---
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#1b625b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Brightside Dental" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/_astro/Layout.Dc463SiI.css" />
+    <link rel="stylesheet" href="/styles/blog.css" />
+    <script is:inline>document.documentElement.classList.replace('no-js', 'js');</script>
+  </head>
+  <body class="min-h-screen bg-white font-sans antialiased" data-page={page}>
+    <slot />
+    <script src="/scripts/clinic.js" type="module"></script>
+  </body>
+</html>

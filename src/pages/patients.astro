@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import pageMarkup from "../content-pages/patients.html?raw";
+---
+<SiteLayout title="New Patients, Insurance & Payment \u00b7 Brightside Dental" description="Everything new and returning patients need to know about visits, insurance and payment." page="patients">
+  <Fragment set:html={pageMarkup} />
+</SiteLayout>

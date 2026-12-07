@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import pageMarkup from "../content-pages/home.html?raw";
+---
+<SiteLayout title="Brightside Dental \u2014 Gentle Family & Cosmetic Dentistry in Portwell" description="Gentle family and cosmetic dentistry in Portwell. Friendly care, clear prices and appointments that fit your life." page="home">
+  <Fragment set:html={pageMarkup} />
+</SiteLayout>

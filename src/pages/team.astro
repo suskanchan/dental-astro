@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import pageMarkup from "../content-pages/team.html?raw";
+---
+<SiteLayout title="Our Team \u2014 Dentists & Hygienists \u00b7 Brightside Dental" description="Meet the dentists, hygienists and patient care team at Brightside Dental." page="team">
+  <Fragment set:html={pageMarkup} />
+</SiteLayout>
