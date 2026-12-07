@@ -14,6 +14,8 @@ const blog = defineCollection({
     updatedDate: z.coerce.date().optional(),
     author: z.string().default("Brightside Dental Team"),
     heroImage: z.string().optional(),
+    category: z.string().default("General Dentistry"),
+    tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
   }),
 });

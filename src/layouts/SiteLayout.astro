@@ -1,4 +1,8 @@
 ---
+import "../styles/blog.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
 interface Props {
   title: string;
   description?: string;
@@ -21,11 +25,12 @@ const { title, description = "Gentle, modern dental care for the whole family, i
     <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/fonts/fonts.css" />
     <link rel="stylesheet" href="/_astro/Layout.Dc463SiI.css" />
-    <link rel="stylesheet" href="/styles/blog.css" />
     <script is:inline>document.documentElement.classList.replace('no-js', 'js');</script>
   </head>
   <body class="min-h-screen bg-white font-sans antialiased" data-page={page}>
+    <Header />
     <slot />
+    <Footer />
     <script src="/scripts/clinic.js" type="module"></script>
   </body>
 </html>

@@ -24,3 +24,80 @@
 .blog-cta a { display: inline-block; margin-top: .5rem; padding: .85rem 1.2rem; border-radius: 999px; background: #1b625b; color: #fff; font-weight: 700; text-decoration: none; }
 @media (max-width: 800px) { .blog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .blog-grid { grid-template-columns: 1fr; } .blog-shell { width: min(100% - 2rem, 1120px); } }
+
+/* Blog category and tag labels */
+.blog-category {
+  display: inline-block;
+  margin-bottom: .65rem;
+  padding: .35rem .7rem;
+  border-radius: 999px;
+  background: #eff5f0;
+  color: #1b625b;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  text-decoration: none;
+}
+
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: 1rem 0 .5rem;
+}
+
+.blog-tags a {
+  padding: .3rem .6rem;
+  border: 1px solid #e2e9e4;
+  border-radius: 999px;
+  color: #65756e;
+  font-size: .78rem;
+  text-decoration: none;
+}
+
+.blog-tags a:hover,
+.blog-category:hover {
+  background: #1b625b;
+  color: #fff;
+}
+
+/* Article page refinements */
+.blog-article-head {
+  padding: 1.5rem 0 2rem;
+}
+
+.blog-article-head h1 {
+  line-height: .98;
+}
+
+.blog-article-head .blog-intro {
+  margin: 1rem 0 .85rem;
+}
+
+.blog-article-head .blog-date {
+  margin: .5rem 0 .35rem;
+}
+
+.blog-article-head .blog-category {
+  margin: .25rem 0 .35rem;
+}
+
+.blog-article-head .blog-tags {
+  margin: .5rem 0 0;
+  gap: .4rem;
+}
+
+.blog-article-head .blog-tags a {
+  padding: .25rem .55rem;
+}
+
+.blog-prose {
+  max-width: 720px;
+  padding: 2rem 0;
+}
+
+@media (max-width: 560px) {
+  .blog-article-head h1 {
+    font-size: clamp(2.5rem, 11vw, 3.5rem);
+  }
+}

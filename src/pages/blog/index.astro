@@ -1,27 +1,43 @@
 ---
 import { getCollection } from "astro:content";
 import SiteLayout from "../../layouts/SiteLayout.astro";
+
 const posts = (await getCollection("blog", ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const slugify = (value) =>
+  value.toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 ---
 <SiteLayout title="Dental Notes · Brightside Dental" description="Helpful advice and updates from the Brightside Dental team." page="blog">
   <main class="blog-shell">
     <div class="blog-kicker">Brightside Dental · Journal</div>
     <h1>Dental notes, made simple.</h1>
     <p class="blog-intro">Helpful answers, practical advice and a little reassurance from our team.</p>
+
     <div class="blog-grid">
       {posts.map((post) => (
         <article class="blog-card">
           {post.data.heroImage && <img src={post.data.heroImage} alt="" loading="lazy" />}
           <div class="blog-card-body">
+            <a class="blog-category" href={`/blog/category/${slugify(post.data.category)}/`}>
+              {post.data.category}
+            </a>
             <p class="blog-date">{post.data.pubDate.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}</p>
             <h2><a href={`/blog/${post.id}/`}>{post.data.title}</a></h2>
             <p>{post.data.description}</p>
-            <a class="blog-read" href={`/blog/${post.slug}/`}>Read article <span aria-hidden="true">→</span></a>
+
+            <div class="blog-tags">
+              {post.data.tags.map((tag) => (
+                <a href={`/blog/tag/${slugify(tag)}/`}>#{tag}</a>
+              ))}
+            </div>
+
+            <a class="blog-read" href={`/blog/${post.id}/`}>Read article <span aria-hidden="true">→</span></a>
           </div>
         </article>
       ))}
     </div>
+
     <a class="blog-back" href="/">← Back to Brightside Dental</a>
   </main>
 </SiteLayout>
